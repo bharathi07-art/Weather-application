@@ -1,0 +1,7 @@
+- [x] Modify index.js to auto-run API on page load for multiple cities (e.g., London, New York, Tokyo), store data in array, and display in temp-cards.
+- [x] Update index.html to include proper structure for weather cards in temp-cards div, and add a sponsor section with dynamic/professional design.
+- [x] Update index.css to redesign the page: add new icons (using CSS or emojis), better animations (e.g., fade-in, hover effects), new features like responsive design, improved background, card styles.
+- [x] Ensure the site is compatible with Vercel (static, no server-side code).
+- [x] Test the changes by running the code.
+- [x] Modify the project to display all weather images for various climate conditions in weather cards, using JavaScript to set background images based on climate.
+- [x] Change the entire background based on the searched city climate condition.
